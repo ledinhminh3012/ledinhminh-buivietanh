@@ -1,3 +1,4 @@
+# Chuong trinh chon do uong - Nhom Le Dinh Minh & Bui Viet Anh
 def show_menu() -> None:
     """Hiển thị menu các loại đồ uống ra màn hình.
 
