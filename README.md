@@ -2,7 +2,7 @@
 
 ## Thành viên nhóm
 - Lê Đình Minh (`ledinhminh3012`)
-- Bùi Việt Anh
+- Bùi Việt Anh (`vietanhbui577`)
 
 ## 1. Mô tả bài toán
 - **Mục tiêu:** Xây dựng chương trình cho phép người dùng lựa chọn một trong ba loại đồ uống: Nước cam, Nước ép dưa hấu, hoặc Trà bí đao.
