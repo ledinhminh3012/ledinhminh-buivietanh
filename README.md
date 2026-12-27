@@ -1,4 +1,4 @@
-# ledinhminh-buivietanh
+# chương trình chọn đồ uống
 
 ## Thành viên nhóm
 - Lê Đình Minh (`ledinhminh3012`)
